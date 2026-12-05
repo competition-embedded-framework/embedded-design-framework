@@ -1,5 +1,7 @@
 # Embedded Design Framework for Competition Vehicles
 
+**English** · [Português](README.pt-BR.md)
+
 A design framework for developing **low-voltage embedded electronic systems in student competition
 vehicles** — Baja SAE, Formula SAE / Formula Student and similar — built so that a project survives the
 yearly turnover of team members.
@@ -57,6 +59,25 @@ systems in competition vehicles). Undergraduate thesis in Electrical Engineering
 Computer Systems), Escola Politécnica da Universidade de São Paulo, 2026.
 
 Advisor: Prof. Dr. Renato Machado Monaro.
+
+## Reference application
+
+The framework was applied end to end to the data acquisition and telemetry system of the Poli Baja
+team: CAN bus, Raspberry Pi in the car, 4G uplink and a live Grafana dashboard in the pit. Code,
+manual and bench tests are in
+**[competition-embedded-framework/baja-can-telemetry](https://github.com/competition-embedded-framework/baja-can-telemetry)**.
+
+## How to cite
+
+Use the **"Cite this repository"** button on GitHub (from [`CITATION.cff`](CITATION.cff)), or:
+
+> GUTIRREZ, Calebe Mignella; TIBANA, Rodrigo Massao. *Desenvolvimento e aplicação de um framework de
+> projeto para sistemas eletrônicos embarcados em veículos de competição*. Trabalho de Formatura
+> (Engenharia Elétrica) — Escola Politécnica, Universidade de São Paulo, São Paulo, 2026.
+
+**Keywords:** embedded systems, design framework, competition vehicles, Baja SAE, Formula SAE,
+Formula Student, requirements traceability, systems engineering, ISO 16750, data acquisition,
+telemetry, Design Science Research.
 
 ## Authors
 

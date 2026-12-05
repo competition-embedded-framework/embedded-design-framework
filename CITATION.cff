@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite the thesis below."
+title: "Embedded Design Framework for Competition Vehicles"
+type: software
+authors:
+  - family-names: Gutirrez
+    given-names: Calebe Mignella
+    alias: CalebeMG
+  - family-names: Tibana
+    given-names: Rodrigo Massao
+    alias: massaotibana
+license: CC-BY-4.0
+repository: "https://github.com/competition-embedded-framework/embedded-design-framework"
+date-released: 2026-12-05
+abstract: >-
+  A design framework for low-voltage embedded electronic systems in student competition vehicles
+  (Baja SAE, Formula SAE / Formula Student), built with the Design Science Research Methodology:
+  seven phases (prerequisites, architecture and topology, hardware and firmware, software and
+  interfaces, power supply, validation, documentation) linked by transition criteria, a traceability
+  matrix and decision records, with artifact templates and tailoring rules, based on ISO 16750.
+  Applied to the CAN telemetry system of the Poli Baja team
+  (https://github.com/competition-embedded-framework/baja-can-telemetry).
+  Framework de projeto para eletrônica embarcada em veículos de competição (TCC, Poli-USP).
+keywords:
+  - embedded systems
+  - sistemas embarcados
+  - design framework
+  - competition vehicles
+  - veículos de competição
+  - Baja SAE
+  - Formula SAE
+  - Formula Student
+  - requirements traceability
+  - rastreabilidade
+  - systems engineering
+  - ISO 16750
+  - Design Science Research
+preferred-citation:
+  type: thesis
+  title: "Desenvolvimento e aplicação de um framework de projeto para sistemas eletrônicos embarcados em veículos de competição"
+  authors:
+    - family-names: Gutirrez
+      given-names: Calebe Mignella
+    - family-names: Tibana
+      given-names: Rodrigo Massao
+  thesis-type: "Undergraduate thesis (Trabalho de Formatura), Electrical Engineering"
+  institution:
+    name: "Escola Politécnica da Universidade de São Paulo"
+    city: "São Paulo"
+    country: BR
+  year: 2026
+  languages:
+    - pt
+  url: "https://github.com/competition-embedded-framework/embedded-design-framework"
