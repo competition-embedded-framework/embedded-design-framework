@@ -67,6 +67,18 @@ team: CAN bus, Raspberry Pi in the car, 4G uplink and a live Grafana dashboard i
 manual and bench tests are in
 **[competition-embedded-framework/baja-can-telemetry](https://github.com/competition-embedded-framework/baja-can-telemetry)**.
 
+## Use it with an AI assistant
+
+**[edf-plugin](https://github.com/competition-embedded-framework/edf-plugin)** turns the framework
+into skills, artifact templates, competition profiles (Baja, Formula, drones, rockets — open to any
+category), an optional safety module and an MCP server with deterministic checks (traceability
+audit, transition criteria, next free ID, coverage). For Claude Code:
+
+```
+/plugin marketplace add competition-embedded-framework/edf-plugin
+/plugin install edf@competition-embedded-framework
+```
+
 ## How to cite
 
 Use the **"Cite this repository"** button on GitHub (from [`CITATION.cff`](CITATION.cff)), or:

@@ -66,6 +66,19 @@ Baja: barramento CAN, Raspberry Pi no carro, envio por 4G e painel Grafana ao vi
 manual e ensaios de bancada estão em
 **[competition-embedded-framework/baja-can-telemetry](https://github.com/competition-embedded-framework/baja-can-telemetry)**.
 
+## Use com um assistente de IA
+
+O **[edf-plugin](https://github.com/competition-embedded-framework/edf-plugin)** transforma o
+framework em skills, modelos de artefatos, perfis de competição (Baja, Fórmula, drones, foguetes,
+aberto a qualquer categoria), um módulo de segurança opcional e um servidor MCP com verificações
+determinísticas (auditoria da rastreabilidade, critérios de transição, próximo identificador livre,
+cobertura). No Claude Code:
+
+```
+/plugin marketplace add competition-embedded-framework/edf-plugin
+/plugin install edf@competition-embedded-framework
+```
+
 ## Como citar
 
 Use o botão **"Cite this repository"** do GitHub (gerado pelo [`CITATION.cff`](CITATION.cff)), ou:
