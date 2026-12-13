@@ -98,5 +98,6 @@ telemetry, Design Science Research.
 
 ## License
 
-Documents and templates: [CC BY 4.0](LICENSE). Use and adapt them for your team; just credit the
-authors.
+Documents and templates: [CC BY-NC-SA 4.0](LICENSE). Use and adapt them for your team for
+non-commercial purposes, credit the authors and share adaptations under the same license.
+Commercial use requires the authors' permission.

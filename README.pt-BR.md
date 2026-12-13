@@ -98,5 +98,6 @@ aquisição de dados, telemetria, Design Science Research.
 
 ## Licença
 
-Documentos e modelos: [CC BY 4.0](LICENSE). Use e adapte para a sua equipe, só dê o crédito aos
-autores.
+Documentos e modelos: [CC BY-NC-SA 4.0](LICENSE). Use e adapte para a sua equipe, sem fins
+comerciais, dando o crédito aos autores e mantendo a mesma licença nas adaptações. Uso comercial
+só com autorização dos autores.
